@@ -75,7 +75,7 @@ wrangler d1 create my-database
 
 应用 schema：
 ```bash
-wrangler d1 execute my-database --file=./schema.sql
+wrangler d1 execute my-database --remote --file=./schema.sql
 ```
 
 ## 第五部分：Worker 代码
