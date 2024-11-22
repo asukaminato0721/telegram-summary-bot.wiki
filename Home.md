@@ -24,7 +24,9 @@
 
 <https://developers.cloudflare.com/ai-gateway/get-started/>
 
-用于直接在 cf 看 log, 不用每个平台单独看. 也可以方便集成多 llm 接口.
+用于直接在 cf 看 log, 不用每个平台单独看. 也可以方便集成多 llm 接口. 如果使用, 要把代码里的 account_id 改成你自己的.
+
+不用 ai gateway 就把 genAI 相关的代码换成自己供应商提供的.
 
 ## 第二部分：本地开发环境配置
 
