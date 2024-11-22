@@ -87,4 +87,8 @@ wrangler d1 execute my-database --remote --file=./schema.sql
 wrangler deploy
 ```
 
+### set your webhook
+
+Open this url in your browser to set your webhook https://your-worker.username.workers.dev/SECRET_TELEGRAM_API_TOKEN?command=set
+
 enjoy!
