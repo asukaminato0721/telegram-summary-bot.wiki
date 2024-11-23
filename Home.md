@@ -24,9 +24,13 @@
 
 <https://developers.cloudflare.com/ai-gateway/get-started/>
 
-用于直接在 cf 看 log, 不用每个平台单独看. 也可以方便集成多 llm 接口. 如果使用, 要把代码里的 account_id 改成你自己的.
+用于直接在 cf 看 log, 不用每个平台单独看. 也可以方便集成多 llm 接口. 如果使用, 要把 secret 里的 account_id 改成你自己的.
 
 不用 ai gateway 就把 genAI 相关的代码换成自己供应商提供的.
+
+### 6 获取 account_id, 如果使用 ai gateway
+
+<https://developers.cloudflare.com/fundamentals/setup/find-account-and-zone-ids/>
 
 ## 第二部分：本地开发环境配置
 
@@ -56,6 +60,7 @@ git clone 本项目, 目录下新建 `.dev.vars` 文件, 里面写入
 ```
 SECRET_TELEGRAM_API_TOKEN="xxxxxxxxxxxxxxxxxxxx"
 GEMINI_API_KEY="xxxxxxxxxxxxxxxxxxxxx"
+account_id="xxxxxxxxxxxxxxxxx"
 ```
 
 ## 第四部分：配置 D1 数据库
@@ -88,6 +93,14 @@ wrangler d1 execute my-database --remote --file=./schema.sql
 ```bash
 wrangler deploy
 ```
+
+### set secret
+
+```
+wrangler secret put SECRET_TELEGRAM_API_TOKEN  # and other secret
+```
+
+then input the key
 
 ### set your webhook
 
